@@ -1,4 +1,9 @@
-# ComOffice
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="comoffice-logo-white.svg">
+    <img src="comoffice-logo.svg" alt="ComOffice" height="48">
+  </picture>
+</h1>
 
 **Word, Excel and PowerPoint files in your own apps and systems.** Powered by KDAN.
 
