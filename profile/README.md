@@ -17,7 +17,7 @@ ComOffice is the document engine behind [LynxOffice](https://lynxoffice.com), pa
 | [ComOfficeKit-Apple](https://github.com/ComOfficeKit/ComOfficeKit-Apple) | iOS, iPadOS and macOS apps, in Swift | Two binary frameworks, with samples |
 | [ComOfficeKit-Windows](https://github.com/ComOfficeKit/ComOfficeKit-Windows) | Windows apps, and services on Windows Server or x64 Linux, in .NET 8 or later | One NuGet package with the Windows and Linux engines inside, with samples |
 
-Each repository's README covers the API, the requirements, the free trial and licensing.
+Each repository's README covers the API, the requirements, the free trial and licensing. On the website: [licensing](https://comofficekit.com/licensing/), [file formats and platforms](https://comofficekit.com/formats/) and [every release](https://comofficekit.com/release-notes/).
 
 ### Open source, on the .NET SDK
 
@@ -26,9 +26,9 @@ Two companions you can copy into your own product, under the MIT licence. The SD
 | Repository | What it is |
 |---|---|
 | [ComOfficeKit-WebViewer](https://github.com/ComOfficeKit/ComOfficeKit-WebViewer) | A view-only web component for Word, Excel and PowerPoint documents: your server draws the pages with the SDK, the browser shows them. With HTML, React and Vue starters |
-| [ComOfficeKit-MCP](https://github.com/ComOfficeKit/ComOfficeKit-MCP) | A Model Context Protocol server and command line that let AI agents open, read, edit, render and compare Word, Excel and PowerPoint files |
+| [ComOfficeKit-MCP](https://github.com/ComOfficeKit/ComOfficeKit-MCP) | A Model Context Protocol server and command line that let AI agents open, read, edit, render and compare Word, Excel and PowerPoint files. Set up and verified with Claude Code, Cursor and Codex: [AI agents](https://comofficekit.com/ai-agents/) |
 
-[Website](https://comofficekit.com) · Contact: [support@comofficekit.com](mailto:support@comofficekit.com)
+[Website](https://comofficekit.com) · [AI agents](https://comofficekit.com/ai-agents/) · [Release notes](https://comofficekit.com/release-notes/) · Contact: [support@comofficekit.com](mailto:support@comofficekit.com)
 
 ---
 
